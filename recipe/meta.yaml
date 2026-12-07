@@ -1,5 +1,5 @@
 {% set name = "scqubits" %}
-{% set version = "4.3.1" %}
+{% set version = "5.0" %}
 {% set python_min = "3.9" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: a40440e7270fa559d201220524f8b95eaae24235a1d4918ad08dc7358a0c39e4
+  sha256: 0759dc08f6b4eeea6e41b439d49bd43b64f3643695e123e59094b9afe32538b3
 
 build:
   number: 0
